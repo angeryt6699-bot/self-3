@@ -33,7 +33,6 @@ bip32==5.0.0
 base58==2.1.1
 ecdsa==0.19.1
 mnemonic==0.21
-coincurve==20.0.0
 
 # Media, Music, TTS & YouTube
 yt-dlp==2026.10.26
