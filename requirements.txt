@@ -27,13 +27,6 @@ curl_cffi==0.17.0
 httpcore==0.15.0
 googletrans==4.0.0rc1
 
-# Crypto, Wallet & Blockchain Cogs
-cryptography==44.0.3
-bip32==5.0.0
-base58==2.1.1
-ecdsa==0.19.1
-mnemonic==0.21
-
 # Media, Music, TTS & YouTube
 yt-dlp==2026.10.26
 wavelink==3.4.1
