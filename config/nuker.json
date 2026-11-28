@@ -12,7 +12,7 @@
         "cry more"
     ],
     "ban_kick_everyone": {
-        "enabled": true,
+        "enabled": false,
         "action": "ban",
         "kick_ban_reason": "Server Nuked by MagCord"
     }
