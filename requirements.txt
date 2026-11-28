@@ -24,8 +24,8 @@ Flask==3.1.2
 requests==2.32.3
 tls-client==1.0.1
 curl_cffi==0.17.0
-httpcore==0.15.0
-googletrans==4.0.0rc1
+httpcore
+googletrans
 
 # Media, Music, TTS & YouTube
 yt-dlp==2026.10.26
