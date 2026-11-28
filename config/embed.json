@@ -1,0 +1,11 @@
+{
+    "title": "{title}",
+    "embed_author_name": "{author_name}",
+    "embed_author_icon": "https://i.postimg.cc/qqPHw8yV/Mag-Cord-V4-NO-BG-COM.png",
+    "embed_thumbnail_url": "https://i.postimg.cc/VsqY0zNW/Mag-Cord-V4-M.png",
+    "embed_image_url": "",
+    "embed_footer_text": "Requested by {username} | {time}",
+    "embed_footer_icon": "https://i.postimg.cc/qqPHw8yV/Mag-Cord-V4-NO-BG-COM.png",
+    "embed_color": "#866ef7",
+    "font": 0
+}

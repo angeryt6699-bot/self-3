@@ -1,0 +1,27 @@
+{
+    "token": "",
+    "lavalink_nodes": [
+        {
+            "lavalink_host": "lavalink.nazha.online",
+            "lavalink_port": 443,
+            "lavalink_password": "nazhafreelava",
+            "lavalink_https": true
+        },
+        {
+            "lavalink_host": "lavalink.nazha.online",
+            "lavalink_port": 80,
+            "lavalink_password": "nazhafreelava",
+            "lavalink_https": false
+        },
+        {
+            "lavalink_host": "lavalink.serenetia.com",
+            "lavalink_port": 443,
+            "lavalink_password": "serenetia",
+            "lavalink_https": true
+        }
+    ],
+    "lavalink_host": "lavalink.nazha.online",
+    "lavalink_port": 443,
+    "lavalink_password": "nazhafreelava",
+    "lavalink_https": true
+}

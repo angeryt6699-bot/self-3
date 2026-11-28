@@ -1,0 +1,19 @@
+{
+    "webhook_names": [
+        "MagCord-Nuker",
+        "spythen's slave"
+    ],
+    "nuke_messages": [
+        "NUKED LOLLLLL",
+        "NUKED BY MagCord"
+    ],
+    "channel_names": [
+        "womp womp",
+        "cry more"
+    ],
+    "ban_kick_everyone": {
+        "enabled": true,
+        "action": "ban",
+        "kick_ban_reason": "Server Nuked by MagCord"
+    }
+}

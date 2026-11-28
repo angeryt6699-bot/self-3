@@ -1,0 +1,23 @@
+{
+    "alts_tool_joiner": {
+        "captcha_solver": false,
+        "use_proxy": false
+    },
+    "boost_tool_joiner": {
+        "captcha_solver": false,
+        "use_proxy": false
+    },
+    "restore_servers": {
+        "captcha_solver": false,
+        "use_proxy": false
+    },
+    "nitro_sniper": {
+        "captcha_solver": false,
+        "use_proxy": false
+    },
+    "captcha_config": {
+        "service_name": "CapHeaven",
+        "api_key": "",
+        "base_url": "https://capheaven.dcord.co"
+    }
+}

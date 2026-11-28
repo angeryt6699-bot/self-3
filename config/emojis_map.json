@@ -1,0 +1,494 @@
+{
+    "checker_emoji": {
+        "normal": "🤖",
+        "nitro": "<a:SPY_STORE:1329363807876808725>",
+        "themed": "<:MAG_checker:1564337472547196928>",
+        "themed_png_name": "checker"
+    },
+    "tags_emoji": {
+        "normal": "🏷️",
+        "nitro": "<:automod:1479830086784913493>",
+        "themed": "<:MAG_tags:1564337485457260654>",
+        "themed_png_name": "tags"
+    },
+    "react_emoji": {
+        "normal": "💬",
+        "nitro": "<a:reaction:1486809341469265951>",
+        "themed": "<:MAG_reactroles:1564337499164123249>",
+        "themed_png_name": "reactroles"
+    },
+    "wizz_emoji": {
+        "normal": "💣",
+        "nitro": "<a:SPY_STORE:1329362623594106902>",
+        "themed": "<:MAG_wizz:1564337514251165736>",
+        "themed_png_name": "wizz"
+    },
+    "user_emoji": {
+        "normal": "👤",
+        "nitro": "<:SPY_STORE:1329365754222608466>",
+        "themed": "<:MAG_user:1564337525701746939>",
+        "themed_png_name": "user"
+    },
+    "logo_left_emoji": {
+        "normal": "🚀",
+        "nitro": "<:SPY_STORE:1329152544055754794>",
+        "themed": "<:MAG_boosts:1564337539311992865>",
+        "themed_png_name": "boosts"
+    },
+    "boost_emoji": {
+        "normal": "💗",
+        "nitro": "<a:SPY_STORE:1339224209146118276>",
+        "themed": "<:MAG_boosts:1564337539311992865>",
+        "themed_png_name": "boosts"
+    },
+    "text_emoji": {
+        "normal": "📨",
+        "nitro": "<a:SPY_STORE:1329362303727964200>",
+        "themed": "<:MAG_text:1564337551349780590>",
+        "themed_png_name": "text"
+    },
+    "litecoin_emoji": {
+        "normal": "🪙",
+        "nitro": "<:Litecoin:1349428541967700080>",
+        "themed": "<:MAG_litecoin:1564337561516642374>",
+        "themed_png_name": "litecoin"
+    },
+    "fun_emoji": {
+        "normal": "🤪",
+        "nitro": "<a:SPY_STORE:1329352626642358283>",
+        "themed": "<:MAG_fun:1564337572090609838>",
+        "themed_png_name": "fun"
+    },
+    "logo_right_emoji": {
+        "normal": "👑",
+        "nitro": "<a:SPY_STORE:1329152680492535808>",
+        "themed": "<:MAG_crown:1564337584337850428>",
+        "themed_png_name": "crown"
+    },
+    "copy_emoji": {
+        "normal": "🌀",
+        "nitro": "<:clone:1368496167960313866>",
+        "themed": "<:MAG_copy:1564337594547052674>",
+        "themed_png_name": "copy"
+    },
+    "cross_emoji": {
+        "normal": "❌",
+        "nitro": "<a:SPY_STORE:1329424266554507295>",
+        "themed": "<:MAG_cross:1564337607977082890>",
+        "themed_png_name": "cross"
+    },
+    "gc_emoji": {
+        "normal": "🗨️",
+        "nitro": "<a:SPY_STORE:1329366459801141299>",
+        "themed": "<:MAG_gc:1564337618215379060>",
+        "themed_png_name": "gc"
+    },
+    "autoad_emoji": {
+        "normal": "🛒",
+        "nitro": "<:shoppingcart:1371095778197504120>",
+        "themed": "<:MAG_autoad:1564337629766615072>",
+        "themed_png_name": "autoad"
+    },
+    "title_emoji": {
+        "normal": "🤖",
+        "nitro": "<:SPY_STORE:1329255509735378985>",
+        "themed": "<:MAG_discord:1564337640780595330>",
+        "themed_png_name": "discord"
+    },
+    "connected_emoji": {
+        "normal": "🔷",
+        "nitro": "<a:SPY_STORE:1329152622929903656>",
+        "themed": "<a:MAG_arrow:1564354743415996479>",
+        "themed_png_name": "arrow"
+    },
+    "config_emoji": {
+        "normal": "⚙️",
+        "nitro": "<a:SPY_STORE:1329366046985031733>",
+        "themed": "<:MAG_config:1564337652155678773>",
+        "themed_png_name": "config"
+    },
+    "images_emoji": {
+        "normal": "🖼️",
+        "nitro": "<:SPY_STORE:1329357009690300416>",
+        "themed": "<:MAG_images:1564337663673245748>",
+        "themed_png_name": "images"
+    },
+    "crypto_emoji": {
+        "normal": "💸",
+        "nitro": "<:SPY_STORE:1329362821913251921>",
+        "themed": "<:MAG_crypto:1564337675358576792>",
+        "themed_png_name": "crypto"
+    },
+    "other_emoji": {
+        "normal": "🧩",
+        "nitro": "<a:SPY_STORE:1329368281328648245>",
+        "themed": "<:MAG_others:1564337690638286868>",
+        "themed_png_name": "others"
+    },
+    "guilds_emoji": {
+        "normal": "🏘️",
+        "nitro": "<:guilds:1486682488595288164>",
+        "themed": "<:MAG_guilds:1564337701405204492>",
+        "themed_png_name": "guilds"
+    },
+    "claimed_emoji": {
+        "normal": "💸",
+        "nitro": "<a:SPY_STORE:1329362821913251921>",
+        "themed": "<:MAG_claimed:1564337711903408199>",
+        "themed_png_name": "claimed"
+    },
+    "antinuke_emoji": {
+        "normal": "🛡️",
+        "nitro": "<a:antinuke:1368506125020041319>",
+        "themed": "<:MAG_antinuke:1564337723794268171>",
+        "themed_png_name": "antinuke"
+    },
+    "mods_emoji": {
+        "normal": "🛠️",
+        "nitro": "<a:SPY_STORE:1329357365031731221>",
+        "themed": "<:MAG_mods:1564337735416684626>",
+        "themed_png_name": "mods"
+    },
+    "tick_emoji": {
+        "normal": "✅",
+        "nitro": "<a:SPY_STORE:1329152590964985886>",
+        "themed": "<:MAG_tick:1564337748628738088>",
+        "themed_png_name": "tick"
+    },
+    "spy_emoji": {
+        "normal": "🔍",
+        "nitro": "<:Spy:1497651646757601311>",
+        "themed": "<:MAG_spy:1564337758783279107>",
+        "themed_png_name": "spy"
+    },
+    "warning_emoji": {
+        "normal": "⚠️",
+        "nitro": "<a:SPY_STORE:1330935472523968532>",
+        "themed": "<:MAG_warning:1564337769021706400>",
+        "themed_png_name": "warning"
+    },
+    "activity_emoji": {
+        "normal": "🖥️",
+        "nitro": "<a:SPY_STORE:1329365156475699201>",
+        "themed": "<:MAG_activity:1564337779843006647>",
+        "themed_png_name": "activity"
+    },
+    "greet_emoji": {
+        "normal": "👋",
+        "nitro": "<a:Alp_greet:1369675470202863676>",
+        "themed": "<:MAG_greet:1564337791608037506>",
+        "themed_png_name": "greet"
+    },
+    "vc_emoji": {
+        "normal": "🔊",
+        "nitro": "<a:SPY_STORE:1329369810248667197>",
+        "themed": "<:MAG_vc:1564337801988804671>",
+        "themed_png_name": "vc"
+    },
+    "info_emoji": {
+        "normal": "🔷",
+        "nitro": "<a:SPY_STORE:1329411121832267806>",
+        "themed": "<a:MAG_arrow:1564354743415996479>",
+        "themed_png_name": "arrow"
+    },
+    "allcmd_emoji": {
+        "normal": "⚡",
+        "nitro": "<a:SPY_STORE:1330831246162399332>",
+        "themed": "<:MAG_all:1564337815087489095>",
+        "themed_png_name": "all"
+    },
+    "music_emoji": {
+        "normal": "🎶",
+        "nitro": "<a:musicop:1336676607594860627>",
+        "themed": "<:MAG_music:1564337826395594863>",
+        "themed_png_name": "music"
+    },
+    "divider_emoji": {
+        "normal": "➖",
+        "nitro": "<a:SPY_STORE:1329386865807327253>",
+        "themed": "<:MAG_divider:1564337836680024137>",
+        "themed_png_name": "divider"
+    },
+    "alts_emoji": {
+        "normal": "👥",
+        "nitro": "<:SPY_STORE:1329167611384299685>",
+        "themed": "<:MAG_alts:1564337854371598537>",
+        "themed_png_name": "alts"
+    },
+    "accounts_emoji": {
+        "normal": "👥",
+        "nitro": "<:account:1564231493537103973>",
+        "themed": "<:MAG_accounts:1564337866048536616>",
+        "themed_png_name": "accounts"
+    },
+    "rainbow_emoji": {
+        "normal": "🌈",
+        "nitro": "<a:SPY_STORE:1330940421148246160>",
+        "themed": "",
+        "themed_png_name": ""
+    },
+    "giveaway_emoji": {
+        "normal": "🎊",
+        "nitro": "<a:11_tada:1339966340533846137>",
+        "themed": "<:MAG_giveaway:1564337877247332467>",
+        "themed_png_name": "giveaway"
+    },
+    "wallet_emoji": {
+        "normal": "💳",
+        "nitro": "<:SPY_STORE:1329363159881875478>",
+        "themed": "<:MAG_wallet:1564337891541385337>",
+        "themed_png_name": "wallet"
+    },
+    "nsfw_emoji": {
+        "normal": "🍑",
+        "nitro": "<a:SPY_STORE:1329361784519528502>",
+        "themed": "<:MAG_nsfw:1564337903436308591>",
+        "themed_png_name": "nsfw"
+    },
+    "checking_emoji": {
+        "normal": "⏳",
+        "nitro": "<a:SPY_STORE:1329255330051526657>",
+        "themed": "<:MAG_checking:1564337915524546680>",
+        "themed_png_name": "checking"
+    },
+    "sandclock_emoji": {
+        "normal": "⏳",
+        "nitro": "<:sandclock:1563915155962724352>",
+        "themed": "<:MAG_sandclock:1564337925607657571>",
+        "themed_png_name": "sandclock"
+    },
+    "inr_emoji": {
+        "normal": "💰",
+        "nitro": "<:SPY_STORE:1329152507590479984>",
+        "themed": "<:MAG_inr:1564337938278653982>",
+        "themed_png_name": "inr"
+    },
+    "usd_emoji": {
+        "normal": "💲",
+        "nitro": "<:SPY_STORE:1329434711650603038>",
+        "themed": "<:MAG_usd:1564337949414269119>",
+        "themed_png_name": "usd"
+    },
+    "eur_emoji": {
+        "normal": "💶",
+        "nitro": "<:SPY_STORE:1329435252317229147>",
+        "themed": "<:MAG_euro:1564337963893006396>",
+        "themed_png_name": "euro"
+    },
+    "online_emoji": {
+        "normal": "🟢",
+        "nitro": "<:SPY_STORE:1329412343964106752>",
+        "themed": "",
+        "themed_png_name": ""
+    },
+    "dnd_emoji": {
+        "normal": "🔴",
+        "nitro": "<:SPY_STORE:1329412300557258782>",
+        "themed": "",
+        "themed_png_name": ""
+    },
+    "offline_emoji": {
+        "normal": "⚫",
+        "nitro": "<:SPY_STORE:1329412330928341024>",
+        "themed": "",
+        "themed_png_name": ""
+    },
+    "idle_emoji": {
+        "normal": "🌙",
+        "nitro": "<:SPY_STORE:1329412355981049886>",
+        "themed": "",
+        "themed_png_name": ""
+    },
+    "ai_emoji": {
+        "normal": "🤖",
+        "nitro": "<:ai:1564579928400203886>",
+        "themed": "<:MAG_ai:1564337973657608314>",
+        "themed_png_name": "ai"
+    },
+    "quests_emoji": {
+        "normal": "🎯",
+        "nitro": "<:quests:1556348627461603338>",
+        "themed": "<:MAG_quests:1564337984348881000>",
+        "themed_png_name": "quests"
+    },
+    "orb_emoji": {
+        "normal": "🪐",
+        "nitro": "<:orb:1556348758797582456>",
+        "themed": "<:MAG_orb:1564337995669180418>",
+        "themed_png_name": "orb"
+    },
+    "lock_emoji": {
+        "normal": "🔒",
+        "nitro": "<:lock:1564229249437532321>",
+        "themed": "<:MAG_lock:1564338006666510366>",
+        "themed_png_name": "lock"
+    },
+    "unlock_emoji": {
+        "normal": "🔓",
+        "nitro": "<:unlock:1564229244727464027>",
+        "themed": "<:MAG_unlock:1564338016619855953>",
+        "themed_png_name": "unlock"
+    },
+    "trash_emoji": {
+        "normal": "🗑️",
+        "nitro": "<:trashcan:1564229121482035342>",
+        "themed": "<:MAG_trash:1564338027768324147>",
+        "themed_png_name": "trash"
+    },
+    "pencil_emoji": {
+        "normal": "✏️",
+        "nitro": "<:pencil:1555825495109795921>",
+        "themed": "<:MAG_pencil:1564338038249889994>",
+        "themed_png_name": "pencil"
+    },
+    "memo_emoji": {
+        "normal": "📝",
+        "nitro": "<:page:1564228815411089488>",
+        "themed": "<:MAG_memo:1564338047988932668>",
+        "themed_png_name": "memo"
+    },
+    "bell_emoji": {
+        "normal": "🔔",
+        "nitro": "<:Bell:1564228321795903588>",
+        "themed": "<a:MAG_bell:1564354751074930879>",
+        "themed_png_name": "bell"
+    },
+    "key_emoji": {
+        "normal": "🔑",
+        "nitro": "<:key:1564228090547413133>",
+        "themed": "<a:MAG_key:1564354759312547840>",
+        "themed_png_name": "key"
+    },
+    "celebrate_emoji": {
+        "normal": "🎉",
+        "nitro": "<a:11_tada:1339966340533846137>",
+        "themed": "<a:MAG_celebrate:1564354776739745844>",
+        "themed_png_name": "celebrate"
+    },
+    "siren_emoji": {
+        "normal": "🚨",
+        "nitro": "<a:sirena:1564227860439507155>",
+        "themed": "<a:MAG_siren:1564354785233346660>",
+        "themed_png_name": "siren"
+    },
+    "signal_emoji": {
+        "normal": "📡",
+        "nitro": "<a:Signal:1564227538836922462>",
+        "themed": "<a:MAG_signal:1564354793231618079>",
+        "themed_png_name": "signal"
+    },
+    "link_emoji": {
+        "normal": "🔗",
+        "nitro": "<:link:1564227004021215302>",
+        "themed": "<a:MAG_link:1564354801238671503>",
+        "themed_png_name": "link"
+    },
+    "camera_emoji": {
+        "normal": "📸",
+        "nitro": "<:camera:1564226782499049493>",
+        "themed": "<a:MAG_camera:1564354809639731230>",
+        "themed_png_name": "camera"
+    },
+    "repeat_emoji": {
+        "normal": "🔄",
+        "nitro": "<:repeat:1564226631113900173>",
+        "themed": "<a:MAG_repeat:1564354817353191566>",
+        "themed_png_name": "repeat"
+    },
+    "stop_emoji": {
+        "normal": "🛑",
+        "nitro": "<a:stop:1564226379313057852>",
+        "themed": "<a:MAG_stop:1564354825318170694>",
+        "themed_png_name": "stop"
+    },
+    "chart_up_emoji": {
+        "normal": "📈",
+        "nitro": "<:Chart_Up:1564226156725673984>",
+        "themed": "<a:MAG_chart_up:1564354832972906606>",
+        "themed_png_name": "chart_up"
+    },
+    "chart_down_emoji": {
+        "normal": "📉",
+        "nitro": "<:chart_down:1564226172554842133>",
+        "themed": "<a:MAG_chart_down:1564354841101213717>",
+        "themed_png_name": "chart_down"
+    },
+    "money_emoji": {
+        "normal": "💰",
+        "nitro": "<:Money:1564224089923657839>",
+        "themed": "<a:MAG_money:1564354848294445118>",
+        "themed_png_name": "money"
+    },
+    "stats_emoji": {
+        "normal": "📊",
+        "nitro": "<:stats:1564220182623166525>",
+        "themed": "<a:MAG_stats:1564354856246968424>",
+        "themed_png_name": "stats"
+    },
+    "gift_emoji": {
+        "normal": "🎁",
+        "nitro": "<a:SPY_STORE:1329362678665314346>",
+        "themed": "<:MAG_giveaway:1564337877247332467>",
+        "themed_png_name": "giveaway"
+    },
+    "mute_emoji": {
+        "normal": "🔇",
+        "nitro": "<:mute:1564218906820870194>",
+        "themed": "<a:MAG_mute:1564354864710946856>",
+        "themed_png_name": "mute"
+    },
+    "bulb_emoji": {
+        "normal": "💡",
+        "nitro": "<:bulb:1564218369668816906>",
+        "themed": "<a:MAG_bulb:1564354872302903339>",
+        "themed_png_name": "bulb"
+    },
+    "nitro_emoji": {
+        "normal": "🚀",
+        "nitro": "<:nitro:1500503659878940804>",
+        "themed": "<a:MAG_nitro:1564354880112431317>",
+        "themed_png_name": "nitro"
+    },
+    "usdt_emoji": {
+        "normal": "💵",
+        "nitro": "<:usdt:1564216379513643091>",
+        "themed": "<a:MAG_usdt:1564354888291319859>",
+        "themed_png_name": "usdt"
+    },
+    "polygon_emoji": {
+        "normal": "🟣",
+        "nitro": "<:polygon:1564216439076823116>",
+        "themed": "<a:MAG_polygon:1564354896453566595>",
+        "themed_png_name": "polygon"
+    },
+    "bsc_emoji": {
+        "normal": "🟡",
+        "nitro": "<:bnb:1564216570740215908>",
+        "themed": "<a:MAG_bnb:1564354905819447297>",
+        "themed_png_name": "bnb"
+    },
+    "eth_emoji": {
+        "normal": "🔷",
+        "nitro": "<:eth:1564216619234754583>",
+        "themed": "<a:MAG_eth:1564354913960464485>",
+        "themed_png_name": "eth"
+    },
+    "gemini_emoji": {
+        "normal": "🌐",
+        "nitro": "<:Gemini:1564577250286764132>",
+        "themed": "<:Gemini:1564577250286764132>",
+        "themed_png_name": "gemini"
+    },
+    "groq_emoji": {
+        "normal": "⚡",
+        "nitro": "<:groq:1564577568156549152>",
+        "themed": "<:groq:1564577568156549152>",
+        "themed_png_name": "groq"
+    },
+    "openrouter_emoji": {
+        "normal": "🔗",
+        "nitro": "<:openrouter:1564578139022037062>",
+        "themed": "<:openrouter:1564578139022037062>",
+        "themed_png_name": "openrouter"
+    }
+}

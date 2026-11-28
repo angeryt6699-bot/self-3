@@ -1,0 +1,84 @@
+{
+    "rotator": {
+        "status": false,
+        "statuses": [],
+        "interval": 30
+    },
+    "single_status": {
+        "status": false,
+        "emoji_name": null,
+        "emoji_id": null,
+        "message": ""
+    },
+    "afk": {
+        "users": {},
+        "default_reason": "No Reason Provided",
+        "delete_after": 30,
+        "mentions": [],
+        "blacklist": {
+            "guilds": [],
+            "users": [],
+            "channels": [],
+            "categories": [],
+            "roles": []
+        }
+    },
+    "activity": {
+        "status": false,
+        "type": "playing",
+        "name": "",
+        "url": ""
+    },
+    "activity_rotator": {
+        "status": false,
+        "interval": 30,
+        "activities": []
+    },
+    "custom_rpc": {
+        "status": false,
+        "application_id": "",
+        "type": "watching",
+        "name": "MagCord V4",
+        "details": "MagCord V4",
+        "state": "The Ultimate Selfbot",
+        "platform": "xbox",
+        "party_current": 1,
+        "party_max": 4,
+        "timestamps": {
+            "start": true,
+            "custom_start": 1757070977212,
+            "mm_ss": "9999:59:59"
+        },
+        "assets": {
+            "large_image": "https://i.postimg.cc/VsqY0zNW/Mag-Cord-V4-M.png",
+            "large_text": "MagCord V4",
+            "small_image": "",
+            "small_text": ""
+        },
+        "buttons": []
+    },
+    "rpc": {
+        "status": false,
+        "application_id": "",
+        "type": "watching",
+        "name": "MagCord V4",
+        "details": "MagCord V4",
+        "state": "The Ultimate Selfbot",
+        "platform": "xbox",
+        "party_current": 1,
+        "party_max": 4,
+        "timestamps": {
+            "start": true,
+            "custom_start": 1757070977212,
+            "mm_ss": "9999:59:59"
+        },
+        "assets": {
+            "large_image": "https://i.postimg.cc/VsqY0zNW/Mag-Cord-V4-M.png",
+            "large_text": "MagCord V4",
+            "small_image": "",
+            "small_text": ""
+        },
+        "buttons": []
+    },
+    "presence": ""
+}

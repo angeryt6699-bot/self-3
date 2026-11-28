@@ -1,0 +1,54 @@
+# MagCord V4 - Required Dependencies
+# Extracted directly from core/installer.so (PY_MODULES)
+# Credits: discord.gg/synthex | siddhu.v2
+
+# Core Discord Engine & Selfbot
+discord.py-self[voice]==2.1.0
+disnake==2.12.2
+discord-interactions==0.4.0
+git+https://github.com/Spythen/chat-exporter-self.git
+PyNaCl==1.5.0
+davey==0.1.0
+discord-protos==0.0.2
+
+# Async Web, Sockets & Dashboard Server
+aiofiles==24.1.0
+aiohttp==3.11.13
+async-timeout==3.0.1
+websockets==11.0.3
+websocket-client==1.8.0
+yarl==1.25.1
+Flask==3.1.2
+
+# HTTP Clients, Networking & Solvers
+requests==2.32.3
+tls-client==1.0.1
+curl_cffi==0.17.0
+httpcore==0.15.0
+googletrans==4.0.0rc1
+
+# Crypto, Wallet & Blockchain Cogs
+cryptography==44.0.3
+bip32==5.0.0
+base58==2.1.1
+ecdsa==0.19.1
+mnemonic==0.21
+coincurve==20.0.0
+
+# Media, Music, TTS & YouTube
+yt-dlp==2026.10.26
+wavelink==3.4.1
+gTTS==2.5.4
+pillow==11.1.0
+qrcode==8.0
+matplotlib==3.10.0
+
+# System, CLI UI & Utilities
+psutil==7.0.0
+pystyle==2.9
+colorama==0.4.6
+pytz==2025.1
+python-dateutil==2.9.0.post0
+phonenumbers==8.13.55
+emoji==2.14.0
+typing_extensions==4.12.2

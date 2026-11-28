@@ -1,0 +1,23 @@
+{
+    "magcord_guild_id": 1570146233140650014,
+    "boost_logs_channel_id": 1570381004428935259,
+    "oauth_boost_logs_channel_id": 1570381007142658139,
+    "user_ping_scan_channel_id": 1570380986380984411,
+    "role_ping_scan_channel_id": 1570380988599504946,
+    "embed_mode_channel_id": 1570380999173476452,
+    "wallets_channel_id": 1570381000821964821,
+    "commands_logs_channel_id": 1570381008858128444,
+    "server_logs_channel_id": 1570381010632310864,
+    "relationship_logs_channel_id": 1570381012515553320,
+    "gc_logs_channel_id": 1570381014658711582,
+    "giveaway_sniper_channel_id": 1570380995281031218,
+    "server_msgs_sniper_channel_id": 1570381016819048488,
+    "dm_msgs_sniper_channel_id": 1570381022850191510,
+    "gc_msgs_sniper_channel_id": 1570381024582570034,
+    "server_edit_sniper_channel_id": 1570381026788642836,
+    "dm_edit_sniper_channel_id": 1570381031461093447,
+    "gc_edit_sniper_channel_id": 1570381034128936990,
+    "nitro_sniper_channel_id": 1570380991460286464,
+    "keyword_notifier_channel_id": 1570380997277782106,
+    "transcript_channel_id": 1570381039195656192
+}

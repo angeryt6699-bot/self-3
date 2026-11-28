@@ -1,0 +1,27 @@
+{
+    "giveaway_bots_ids": [
+        824119071556763668,
+        530082442967646230,
+        899899858981371935,
+        235148962103951360,
+        903690362114158632,
+        825617171589759006,
+        1518950278559174748,
+        1344240724526235759
+    ],
+    "join_delay": 0,
+    "win_keywords": [
+        "won",
+        "congratulations",
+        "congrats"
+    ],
+    "keywords": [
+        "giveaway",
+        "react to enter",
+        "ends in",
+        "\ud83c\udf89",
+        "ends at",
+        "reacting"
+    ],
+    "blacklisted_servers": []
+}

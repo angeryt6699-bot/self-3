@@ -1,0 +1,780 @@
+{
+    "user-ping-scan": {
+        "enabled": true,
+        "by": {
+            "on_discord_webhook": true,
+            "on_whatsapp": true,
+            "in_discord_dms": true
+        }
+    },
+    "user-id-scan": {
+        "enabled": true,
+        "by": {
+            "on_discord_webhook": true,
+            "on_whatsapp": true,
+            "in_discord_dms": true
+        }
+    },
+    "username-scan": {
+        "enabled": true,
+        "by": {
+            "on_discord_webhook": true,
+            "on_whatsapp": true,
+            "in_discord_dms": true
+        }
+    },
+    "giveaway-sniper": {
+        "enabled": true,
+        "by": {
+            "on_discord_webhook": true,
+            "on_whatsapp": true,
+            "in_discord_dms": true
+        }
+    },
+    "role-ping-scan": {
+        "enabled": true,
+        "by": {
+            "on_discord_webhook": true,
+            "on_whatsapp": true,
+            "in_discord_dms": true
+        }
+    },
+    "keyword-notifier": {
+        "enabled": true,
+        "by": {
+            "on_discord_webhook": true,
+            "on_whatsapp": true,
+            "in_discord_dms": true
+        }
+    },
+    "nitro-sniper": {
+        "enabled": true,
+        "by": {
+            "on_discord_webhook": true,
+            "on_whatsapp": true,
+            "in_discord_dms": true
+        }
+    },
+    "server-logs": {
+        "enabled": true
+    },
+    "relationship-logs": {
+        "enabled": true
+    },
+    "gc-logs": {
+        "enabled": true
+    },
+    "server-msgs-sniper": {
+        "enabled": true
+    },
+    "dm-msgs-sniper": {
+        "enabled": true
+    },
+    "gc-msgs-sniper": {
+        "enabled": true
+    },
+    "server-edit-sniper": {
+        "enabled": true
+    },
+    "dm-edit-sniper": {
+        "enabled": true
+    },
+    "gc-edit-sniper": {
+        "enabled": true
+    },
+    "notifications": [
+        {
+            "id": "1545776545715720324",
+            "channel_id": "1479065486581829663",
+            "guild_id": null,
+            "source_guild": "Direct Message",
+            "source_channel": "DMs",
+            "author_id": "803904603581710336",
+            "author_name": "!               Aizen \u08ea \u05b4\u05b6\u05b8\u263e.\u2b51\u08ea",
+            "author_username": "inlovew.tara",
+            "author_avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "author": "inlovew.tara",
+            "avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "content": "",
+            "message": "",
+            "jump_url": "https://discord.com/channels/@me/1479065486581829663/1545776545715720324",
+            "url": "https://discord.com/channels/@me/1479065486581829663/1545776545715720324",
+            "timestamp": 1788612250,
+            "time": "06:14 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545776435426369668",
+            "channel_id": "1479065486581829663",
+            "guild_id": null,
+            "source_guild": "Direct Message",
+            "source_channel": "DMs",
+            "author_id": "803904603581710336",
+            "author_name": "!               Aizen \u08ea \u05b4\u05b6\u05b8\u263e.\u2b51\u08ea",
+            "author_username": "inlovew.tara",
+            "author_avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "author": "inlovew.tara",
+            "avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "content": "ki usme dm mein se aadhe msgs delete ho chuke hai mere jab mene chaalu kara tha phele",
+            "message": "ki usme dm mein se aadhe msgs delete ho chuke hai mere jab mene chaalu kara tha phele",
+            "jump_url": "https://discord.com/channels/@me/1479065486581829663/1545776435426369668",
+            "url": "https://discord.com/channels/@me/1479065486581829663/1545776435426369668",
+            "timestamp": 1788612224,
+            "time": "06:13 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545776371450642622",
+            "channel_id": "1479065486581829663",
+            "guild_id": null,
+            "source_guild": "Direct Message",
+            "source_channel": "DMs",
+            "author_id": "803904603581710336",
+            "author_name": "!               Aizen \u08ea \u05b4\u05b6\u05b8\u263e.\u2b51\u08ea",
+            "author_username": "inlovew.tara",
+            "author_avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "author": "inlovew.tara",
+            "avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "content": "i mean mai bta rha hu",
+            "message": "i mean mai bta rha hu",
+            "jump_url": "https://discord.com/channels/@me/1479065486581829663/1545776371450642622",
+            "url": "https://discord.com/channels/@me/1479065486581829663/1545776371450642622",
+            "timestamp": 1788612208,
+            "time": "06:13 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545775098370465844",
+            "channel_id": "1479065486581829663",
+            "guild_id": null,
+            "source_guild": "Direct Message",
+            "source_channel": "DMs",
+            "author_id": "803904603581710336",
+            "author_name": "!               Aizen \u08ea \u05b4\u05b6\u05b8\u263e.\u2b51\u08ea",
+            "author_username": "inlovew.tara",
+            "author_avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "author": "inlovew.tara",
+            "avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "content": "nd aage ke msgs delete nhi kre",
+            "message": "nd aage ke msgs delete nhi kre",
+            "jump_url": "https://discord.com/channels/@me/1479065486581829663/1545775098370465844",
+            "url": "https://discord.com/channels/@me/1479065486581829663/1545775098370465844",
+            "timestamp": 1788611905,
+            "time": "06:08 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545775044087652393",
+            "channel_id": "1479065486581829663",
+            "guild_id": null,
+            "source_guild": "Direct Message",
+            "source_channel": "DMs",
+            "author_id": "803904603581710336",
+            "author_name": "!               Aizen \u08ea \u05b4\u05b6\u05b8\u263e.\u2b51\u08ea",
+            "author_username": "inlovew.tara",
+            "author_avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "author": "inlovew.tara",
+            "avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "content": "uske aadhe msgs toh delete ho gye iss tool se",
+            "message": "uske aadhe msgs toh delete ho gye iss tool se",
+            "jump_url": "https://discord.com/channels/@me/1479065486581829663/1545775044087652393",
+            "url": "https://discord.com/channels/@me/1479065486581829663/1545775044087652393",
+            "timestamp": 1788611892,
+            "time": "06:08 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545774953696198746",
+            "channel_id": "1479065486581829663",
+            "guild_id": null,
+            "source_guild": "Direct Message",
+            "source_channel": "DMs",
+            "author_id": "803904603581710336",
+            "author_name": "!               Aizen \u08ea \u05b4\u05b6\u05b8\u263e.\u2b51\u08ea",
+            "author_username": "inlovew.tara",
+            "author_avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "author": "inlovew.tara",
+            "avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "content": "mene usse block kr rkha tha phele",
+            "message": "mene usse block kr rkha tha phele",
+            "jump_url": "https://discord.com/channels/@me/1479065486581829663/1545774953696198746",
+            "url": "https://discord.com/channels/@me/1479065486581829663/1545774953696198746",
+            "timestamp": 1788611870,
+            "time": "06:07 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545774888093089903",
+            "channel_id": "1479065486581829663",
+            "guild_id": null,
+            "source_guild": "Direct Message",
+            "source_channel": "DMs",
+            "author_id": "803904603581710336",
+            "author_name": "!               Aizen \u08ea \u05b4\u05b6\u05b8\u263e.\u2b51\u08ea",
+            "author_username": "inlovew.tara",
+            "author_avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "author": "inlovew.tara",
+            "avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "content": "ek frnd ke dm mein kr rha",
+            "message": "ek frnd ke dm mein kr rha",
+            "jump_url": "https://discord.com/channels/@me/1479065486581829663/1545774888093089903",
+            "url": "https://discord.com/channels/@me/1479065486581829663/1545774888093089903",
+            "timestamp": 1788611855,
+            "time": "06:07 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545765917777076254",
+            "channel_id": "1479065486581829663",
+            "guild_id": null,
+            "source_guild": "Direct Message",
+            "source_channel": "DMs",
+            "author_id": "803904603581710336",
+            "author_name": "!               Aizen \u08ea \u05b4\u05b6\u05b8\u263e.\u2b51\u08ea",
+            "author_username": "inlovew.tara",
+            "author_avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "author": "inlovew.tara",
+            "avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "content": "",
+            "message": "",
+            "jump_url": "https://discord.com/channels/@me/1479065486581829663/1545765917777076254",
+            "url": "https://discord.com/channels/@me/1479065486581829663/1545765917777076254",
+            "timestamp": 1788609716,
+            "time": "05:31 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545765855730733117",
+            "channel_id": "1479065486581829663",
+            "guild_id": null,
+            "source_guild": "Direct Message",
+            "source_channel": "DMs",
+            "author_id": "803904603581710336",
+            "author_name": "!               Aizen \u08ea \u05b4\u05b6\u05b8\u263e.\u2b51\u08ea",
+            "author_username": "inlovew.tara",
+            "author_avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "author": "inlovew.tara",
+            "avatar": "https://cdn.discordapp.com/avatars/803904603581710336/a1bf9dbb663c713c9d2dee0d85a34194.png?size=1024",
+            "content": "Microsoft Windows [Version 10.0.26200.9168]\n(c) Microsoft Corporation. All rights reserved.\n\nC:\\Users\\asaks\\Downloads\\chat clear>python main.py\nAuthen",
+            "message": "Microsoft Windows [Version 10.0.26200.9168]\n(c) Microsoft Corporation. All rights reserved.\n\nC:\\Users\\asaks\\Downloads\\chat clear>python main.py\nAuthen",
+            "jump_url": "https://discord.com/channels/@me/1479065486581829663/1545765855730733117",
+            "url": "https://discord.com/channels/@me/1479065486581829663/1545765855730733117",
+            "timestamp": 1788609701,
+            "time": "05:31 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545765152471654560",
+            "channel_id": "1545387793864196197",
+            "guild_id": "1545387793428127765",
+            "source_guild": "Logan Stephens's server",
+            "source_channel": "general",
+            "author_id": "1535466323302420541",
+            "author_name": "Logan Stephens",
+            "author_username": "epichero89660763192",
+            "author_avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "author": "epichero89660763192",
+            "avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "content": "@! IShowVelocity",
+            "message": "@! IShowVelocity",
+            "jump_url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545765152471654560",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545765152471654560",
+            "timestamp": 1788609536,
+            "time": "05:28 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545763052379443300",
+            "channel_id": "1545762949996744764",
+            "guild_id": null,
+            "source_guild": "Direct Message",
+            "source_channel": "DMs",
+            "author_id": "1535466323302420541",
+            "author_name": "Logan Stephens",
+            "author_username": "epichero89660763192",
+            "author_avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "author": "epichero89660763192",
+            "avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "content": "@! IShowVelocity",
+            "message": "@! IShowVelocity",
+            "jump_url": "https://discord.com/channels/@me/1545762949996744764/1545763052379443300",
+            "url": "https://discord.com/channels/@me/1545762949996744764/1545763052379443300",
+            "timestamp": 1788609034,
+            "time": "05:20 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545762632106123407",
+            "channel_id": "1545387793864196197",
+            "guild_id": "1545387793428127765",
+            "source_guild": "Logan Stephens's server",
+            "source_channel": "general",
+            "author_id": "1535466323302420541",
+            "author_name": "Logan Stephens",
+            "author_username": "epichero89660763192",
+            "author_avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "author": "epichero89660763192",
+            "avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "content": "@! IShowVelocity",
+            "message": "@! IShowVelocity",
+            "jump_url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545762632106123407",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545762632106123407",
+            "timestamp": 1788608936,
+            "time": "05:18 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545755251116867714",
+            "channel_id": "1545387793864196197",
+            "guild_id": "1545387793428127765",
+            "source_guild": "Logan Stephens's server",
+            "source_channel": "general",
+            "author_id": "1535466323302420541",
+            "author_name": "Logan Stephens",
+            "author_username": "epichero89660763192",
+            "author_avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "author": "epichero89660763192",
+            "avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "content": "@! IShowVelocity",
+            "message": "@! IShowVelocity",
+            "jump_url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545755251116867714",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545755251116867714",
+            "timestamp": 1788607175,
+            "time": "04:49 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545755181768253490",
+            "channel_id": "1545387793864196197",
+            "guild_id": "1545387793428127765",
+            "source_guild": "Logan Stephens's server",
+            "source_channel": "general",
+            "author_id": "1535466323302420541",
+            "author_name": "Logan Stephens",
+            "author_username": "epichero89660763192",
+            "author_avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "author": "epichero89660763192",
+            "avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "content": "@! IShowVelocity",
+            "message": "@! IShowVelocity",
+            "jump_url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545755181768253490",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545755181768253490",
+            "timestamp": 1788607159,
+            "time": "04:49 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "id": "1545754968173322371",
+            "channel_id": "1545387793864196197",
+            "guild_id": "1545387793428127765",
+            "source_guild": "Logan Stephens's server",
+            "source_channel": "general",
+            "author_id": "1535466323302420541",
+            "author_name": "Logan Stephens",
+            "author_username": "epichero89660763192",
+            "author_avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "author": "epichero89660763192",
+            "avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+            "content": "@! IShowVelocity",
+            "message": "@! IShowVelocity",
+            "jump_url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545754968173322371",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545754968173322371",
+            "timestamp": 1788607107,
+            "time": "04:48 PM",
+            "type": "afk-ping",
+            "title": "AFK Mention"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "kimu.uhq mentioned you in Velo Shop - Nutify | Questy | MagCord: no good \ud83d\ude14\ud83d\udd2a",
+            "time": "01:57 PM",
+            "author": "kimu.uhq",
+            "avatar": "https://cdn.discordapp.com/avatars/1366824047534542910/a_f336d65d6a62f7c357a6b9d732c5ff21.gif?size=1024",
+            "url": "https://discord.com/channels/1515050474536046764/1545173696870879252/1545712023004778536"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "epichero89660763192 mentioned you in Logan Stephens's server: <@1236889131125051513>",
+            "time": "01:57 PM",
+            "author": "epichero89660763192",
+            "avatar": "",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545711908600942663"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "epichero89660763192 mentioned you in Logan Stephens's server: <@1236889131125051513>",
+            "time": "01:56 PM",
+            "author": "epichero89660763192",
+            "avatar": "",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545711611094765568"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:48 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545709609761775626"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:48 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545709614035902564"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:48 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545709600555278337"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:47 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545709477590994984"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:47 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545709481974042664"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:47 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545709468812050453"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:47 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545709359135330304"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:47 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545709363266846832"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:47 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545709350935330886"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:47 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545709339023642676"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:45 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545708935896629288"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:45 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545708941223268425"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:45 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545708930959937628"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:45 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545708920230776833"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "epichero89660763192 mentioned you in Logan Stephens's server: <@1236889131125051513>",
+            "time": "01:45 PM",
+            "author": "epichero89660763192",
+            "avatar": "",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545708910823079956"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "epichero89660763192 mentioned you in Logan Stephens's server: <@1236889131125051513>",
+            "time": "01:37 PM",
+            "author": "epichero89660763192",
+            "avatar": "",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545706824878137374"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:37 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545706834554392617"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:36 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545706733748490400"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:36 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545706737569370172"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:36 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545706725930442754"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:36 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1464896744730132613/1545706706044977232"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "epichero89660763192 mentioned you in Logan Stephens's server: <@1236889131125051513>",
+            "time": "01:36 PM",
+            "author": "epichero89660763192",
+            "avatar": "",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545706711468220478"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: No results pending!",
+            "time": "01:36 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1464896744730132613/1545706709362679838"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:36 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545706658313797736"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: No results pending!",
+            "time": "01:36 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545706674340499577"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:36 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545706664064458845"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: No results pending!",
+            "time": "01:36 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545706673899831376"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "epichero89660763192 mentioned you in Logan Stephens's server: <@1236889131125051513>",
+            "time": "01:36 PM",
+            "author": "epichero89660763192",
+            "avatar": "",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545706654366965760"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:16 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545701672951742467"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:16 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545701599362547813"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "epichero89660763192 mentioned you in Logan Stephens's server: <@1236889131125051513>",
+            "time": "01:16 PM",
+            "author": "epichero89660763192",
+            "avatar": "",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545701584560721960"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:16 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1464896744730132613/1545701530676760577"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:08 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545699751113134141"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:08 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545699747229208647"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "epichero89660763192 mentioned you in Logan Stephens's server: <@1236889131125051513>",
+            "time": "01:08 PM",
+            "author": "epichero89660763192",
+            "avatar": "",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545699736487460874"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:08 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1464896744730132613/1545699725146062948"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:08 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545699538180898847"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "SpotifyCord | IShowVelocitt mentioned you in DMs: ",
+            "time": "01:08 PM",
+            "author": "SpotifyCord | IShowVelocitt",
+            "avatar": "https://cdn.discordapp.com/avatars/1518950278559174748/d8f4514698fbd810bc60dc9564b7fd3e.png?size=1024",
+            "url": "https://discord.com/channels/@me/1518982358311633048/1545699526453764116"
+        },
+        {
+            "type": "afk-ping",
+            "title": "AFK Mention",
+            "message": "epichero89660763192 mentioned you in Logan Stephens's server: <@1236889131125051513>",
+            "time": "01:08 PM",
+            "author": "epichero89660763192",
+            "avatar": "",
+            "url": "https://discord.com/channels/1545387793428127765/1545387793864196197/1545699519805657088"
+        }
+    ]
+}

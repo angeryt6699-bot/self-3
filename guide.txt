@@ -1,0 +1,74 @@
+================================================================================
+                    MAGCORD V4 - HOW TO RUN & SETUP GUIDE
+          Cracked & Setup by @siddhu.v2 & @siddhu_irl | discord.gg/synthex
+================================================================================
+
+Yo, follow these steps and you'll have both the dashboard and the selfbot running
+in less than 2 minutes. No dev license keys, no fees, no clown behavior.
+
+--------------------------------------------------------------------------------
+1. CONFIGURATION (DO THIS FIRST!)
+--------------------------------------------------------------------------------
+Before firing up anything:
+- Open `tokens.txt` in the root folder.
+- Put your Discord account token on the VERY FIRST LINE (line 1).
+
+- HOSTING ON A VPS / PTERODACTYL PANEL? (IMPORTANT IP & PORT SETUP):
+  Open `config/config.json`:
+  1. Change `"port"` to whatever port your panel assigned you (e.g. "2001", "8080", etc.)
+  2. Change `"full_url"` to your VPS/Panel IP and port:
+     e.g., `"full_url": "YOUR_VPS_IP:PORT"` or `"YOUR_DOMAIN:PORT"`
+  3. Then you can open `http://YOUR_VPS_IP:PORT` in your browser to access the dashboard!
+  (If you are just running locally on Windows PC, leave it as default localhost:2001).
+
+- (Optional): If you want to tweak prefixes, specific toggles, or settings, 
+  open `config/config.json` or `config/bot_config.json` and edit whatever you want.
+- That's literally it for config. You're good to go.
+
+--------------------------------------------------------------------------------
+2. RUNNING ON WINDOWS
+--------------------------------------------------------------------------------
+Because MagCord's compiled .so modules are built for Linux x86_64 ELF:
+1. Make sure you have WSL (Ubuntu) installed on your Windows machine:
+   - If not installed, open PowerShell as Admin and run: `wsl --install -d Ubuntu`
+2. Make sure Python 3.12 is installed inside your Ubuntu WSL:
+   - Open Ubuntu terminal and install it:
+     `sudo apt update && sudo apt install -y python3.12 python3.12-venv python3-pip`
+3. Now go back to Windows folder and just double click:
+   --> `run.bat` <--
+4. That's it! `run.bat` automatically bridges into WSL Ubuntu, activates the 
+   Python 3.12 environment, and launches everything for you.
+
+--------------------------------------------------------------------------------
+3. RUNNING ON LINUX / VPS / HOSTING PANELS
+--------------------------------------------------------------------------------
+If you are running on an Ubuntu/Debian VPS or a Pterodactyl / Linux panel:
+1. Make sure the container / panel environment is running Python 3.12 (REQUIRED).
+   (Python 3.11 or 3.13 won't work because Cython .so binaries are compiled 
+   specifically for CPython 3.12).
+2. If dependencies are missing, install them once:
+   `pip install -r requirements.txt`
+3. Start the launcher directly:
+   --> `python3 run.py` <--
+
+--------------------------------------------------------------------------------
+4. WHAT HAPPENS AFTER STARTUP?
+--------------------------------------------------------------------------------
+1. The Dashboard Server binds instantly on:
+   http://localhost:2001 (or your VPS IP:2001)
+
+2. Our background auto-starter triggers the bot immediately behind the scenes. 
+   You DO NOT need to click "Start Bot" in the web dashboard!
+
+3. IMPORTANT: Once you see the dashboard banner, WAIT 20-30 SECONDS!
+   The bot takes about 20-30s to sync your Discord friends, guilds, cache, 
+   and fire up the gateway socket. 
+
+4. Boom. All commands, custom cogs, embeds, Discord API calls, and external APIs 
+   work 100% smooth.
+
+Credits:
+- @siddhu.v2
+- @siddhu_irl
+- discord.gg/synthex
+================================================================================

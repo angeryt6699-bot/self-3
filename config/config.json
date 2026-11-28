@@ -1,0 +1,16 @@
+{
+    "font": 0,
+    "mode": 4,
+    "port": "2001",
+    "https": false,
+    "prefix": "+",
+    "full_url": "localhost:2001",
+    "logo_url": "https://i.postimg.cc/qqPHw8yV/Mag-Cord-V4-NO-BG-COM.png",
+    "time_zone": "Asia/Kolkata",
+    "emojis_type": "nitro",
+    "license_key": "MAG-XXXX-XXXX-XXXX",
+    "active_token": 1,
+    "phone_number": "",
+    "selfbot_name": "MagCord",
+    "private_view": false
+}

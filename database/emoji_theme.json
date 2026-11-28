@@ -1,0 +1,15 @@
+{
+    "current_hex": "866EF7",
+    "total_target": 71,
+    "uploaded_count": 71,
+    "remaining_count": 0,
+    "static_slots_used": 50,
+    "static_slots_total": 50,
+    "static_slots_available": 0,
+    "animated_slots_used": 21,
+    "animated_slots_total": 50,
+    "animated_slots_available": 29,
+    "completed": true,
+    "last_updated": "2026-10-26 19:08:11 UTC",
+    "rate_limited_until": 0
+}

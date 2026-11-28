@@ -1,0 +1,22 @@
+{
+    "boosting_logs_webhook_url": "https://discord.com/api/webhooks/1570381058481061908/xtrula-o252XTmOacqDR0dnvIMNo261sSQP8fBnBtOo1uBFTpv3UNgg7pJ_FPPlhSvSj",
+    "user_ping_scan_webhook_url": "https://discord.com/api/webhooks/1570381064084390019/vk7EIF-jGoYxW8X5bfQCdInd2sTurjCwtdHKkek95mvAjaT4lQj9vV5Df-gWUGjF3vUm",
+    "role_ping_scan_webhook_url": "https://discord.com/api/webhooks/1570381068958310461/cLXbMvbx6DRQ5vKOo8vHnU0sKv7KUAFQdDTKKy4KYi-x5cPXljaoUBV4FDeVBD7LktjN",
+    "embed_mode_webhook_url": "https://discord.com/api/webhooks/1570381075136516236/WumohWoVgkPsLolJeLjbNcUCsVx65o-ZfYC-cUC9WjuVaAhGJtWIKJo2TeIW6hILyXQv",
+    "wallets_webhook_url": "https://discord.com/api/webhooks/1570381087249662044/GrL3nK9mPiQCXK1Su0Nbcnu31liiUamqcBRUAezd7cu_0nXDnwHf7GROm-MRiK4gZKBo",
+    "oauth_boosting_logs_webhook_url": "https://discord.com/api/webhooks/1570381053091127390/7RF2o_us72Ap2aeZMCsm8U6AnHSq4CIjYTu8aoSBYVQ8RAIXgmIjSCfpfjzijQJdsuRm",
+    "commands_logs_webhook_url": "https://discord.com/api/webhooks/1570381095688605697/9y67Wv-RzV30ug0YLALP-4pBzzz3rZpNVJGOyivJrUPqjG4UkWM77etDcvmC631qWwqm",
+    "server_logs_webhook_url": "https://discord.com/api/webhooks/1570381104463093841/enpFTtjn5dM2dt15xjO8J1DxLINm_GyrWeNuAuxD_GQN1nQNWDMoMDxx9h5miznty8R0",
+    "relationship_logs_webhook_url": "https://discord.com/api/webhooks/1570381110238650458/DhDBkMQLp3etTqXd-5-pNG6sJZmoBSDwVZQL7ipc4_IGBEkr0RmmpmBd7c16NLlVjHzK",
+    "gc_logs_webhook_url": "https://discord.com/api/webhooks/1570381116559335505/QRTm0oU_ASbeaJxa8KatjKqeJuHCpXcpWdr0_-a93DUTvt0KMKh9WS7tygrUHZpWP_cR",
+    "giveaway_sniper_webhook_url": "https://discord.com/api/webhooks/1570381133760299008/GeZUl4PH6Tb7nHzA72aX2tI1QnxKN9rkrscc1E8M3nrzmfr3v7iWwZInLj1ndMAkjgRh",
+    "server_msgs_sniper_webhook_url": "https://discord.com/api/webhooks/1570381140164870255/iVrRX6uWFBPfAXhDQOBFtKsH4GBUg3BYJv6En6t1MN6SX9Jcru4kz2ohyvZxPUOjljKu",
+    "dm_msgs_sniper_webhook_url": "https://discord.com/api/webhooks/1570381146582290472/218Mi0Ao0wkJhABJfHWk-HZt-OcXu9Pk3fFslYHed8WWpcJRGfgS5I01kXlisbZ03DE3",
+    "gc_msgs_sniper_webhook_url": "https://discord.com/api/webhooks/1570381152139747419/QeMRuHGyg_Vcmbr8nvo5wpfPacaku0nn9peFIOIrOkDI2V6IS7FyhOLAmdZhYT-8hVq2",
+    "server_edit_sniper_webhook_url": "https://discord.com/api/webhooks/1570381157604794418/arCALV2LkF0ekKPikiSwoHx5eXax1KyXAOKwnlNg27lk-tM6DfWds9ha8A-KWCr095uI",
+    "dm_edit_sniper_webhook_url": "https://discord.com/api/webhooks/1570381162369646632/4bD1eCxsvShZ-U6rNMxt2xoEMW4yXbAHPNdNDZBrQtEeqbgy4aVQHmZTiQpHCRI5Bozh",
+    "gc_edit_sniper_webhook_url": "https://discord.com/api/webhooks/1570381167679504394/sLQ1bvi4XdE-csktYAXUQAK6kueZBx9KUbO7qwFLGxbN5UgCB5Nb_1wkxIGdpAq0YAZJ",
+    "keyword_notifier_webhook_url": "https://discord.com/api/webhooks/1570381187711500345/YJX0LnR3fs8aaaf8WuEbQf2UFWmlbHl62gkq9LbTE-iO2PrdC4Xujj3xwA_srHInGQSZ",
+    "nitro_sniper_webhook_url": "https://discord.com/api/webhooks/1570381172381319218/A3XCE2gH_2k1oHJfIdRKg-9FY6U5Zuf3g3nNcdWqz8lW4oC4n0LPd9CKeqR02IxwfbK5",
+    "transcript_webhook_url": "https://discord.com/api/webhooks/1570381193415753759/QPAvoswVTgzO6v5sdHAogcL3df1euHrYB92NzfKSp7VmUwHvYXiKH7p5gFuYq3Pc6HDG"
+}
